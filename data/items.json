@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-14",
+  "updated": "2026-12-01",
   "note": "Prices are working estimates for the UK private-sale market, not quotes. Re-check against eBay sold listings before offering.",
   "items": [
     {
@@ -1739,6 +1739,89 @@
       ]
     },
     {
+      "id": "canon-efs-17-55-28",
+      "name": "Canon EF-S 17-55mm f/2.8 IS USM",
+      "q": "Canon EF-S 17-55mm f2.8",
+      "cat": "Cameras",
+      "year": "2006",
+      "was": "£880",
+      "now": "£130 – £240",
+      "drop": "−85%",
+      "verdict": "keep",
+      "deal": "£100",
+      "fit": "Walkthrough interiors, directly. Constant f/2.8 at 27-88mm equivalent is the lens for a dim care home lounge or a pub snug where you cannot light the room.",
+      "fitkey": [
+        "walkthroughs",
+        "video"
+      ],
+      "spec": "L-grade optics without the red ring: constant f/2.8 through the range, ring USM focus and a 3-stop stabiliser. Sharp wide open, which is the whole point of owning it.",
+      "flop": "It is an EF-S lens, so it only ever fitted crop DSLRs, and the entire market walked to mirrorless. Canon never gave it a red ring or weather sealing, so it reads as a consumer lens at a professional price and nobody wants it now.",
+      "catch": "The barrel extends and pumps dust into the front group. Almost every used copy has some; it rarely shows in the image, but check the listing photos against a bright background. No weather sealing. Sigma 17-50mm f/2.8 OS and Tamron 17-50mm f/2.8 are the cheaper alternatives at around half the price and most of the quality.",
+      "why": "The best lens you can put on a 200D, and the one worth stretching for. At £100 it costs less than the kit zoom did new."
+    },
+    {
+      "id": "canon-efs-15-85",
+      "name": "Canon EF-S 15-85mm f/3.5-5.6 IS USM",
+      "q": "Canon EF-S 15-85mm",
+      "cat": "Cameras",
+      "year": "2009",
+      "was": "£700",
+      "now": "£90 – £170",
+      "drop": "−87%",
+      "verdict": "keep",
+      "deal": "£70",
+      "fit": "One-lens site visits. 24-136mm equivalent covers a school corridor and a signage detail without a lens change, which matters when you are carrying the pano head as well.",
+      "spec": "The widest useful range Canon built for crop, with genuinely good optics across it and a proper USM motor. Starts at 15mm, which is wider than it sounds and the reason it beats every 18-something kit zoom.",
+      "flop": "A slow variable aperture on a enthusiast-priced lens pleased nobody: the kit-zoom buyers would not pay, and the f/2.8 crowd would not look. So it sold modestly and now sells for nothing.",
+      "catch": "f/3.5 at the wide end and f/5.6 by 85mm, so it is a daylight and tripod lens, not a handheld-indoors one. Check for fungus, which MPB flags on some copies. Heavy vignetting at 15mm wide open, correctable in software.",
+      "why": "The sensible buy if the 17-55 is out of reach. Under £70 it is the cheapest way to make a 200D genuinely useful on a job.",
+      "fitkey": [
+        "walkthroughs"
+      ]
+    },
+    {
+      "id": "canon-efs-55-250-stm",
+      "name": "Canon EF-S 55-250mm f/4-5.6 IS STM",
+      "q": "Canon EF-S 55-250mm STM",
+      "cat": "Cameras",
+      "year": "2013",
+      "was": "£280",
+      "now": "£90 – £150",
+      "drop": "−68%",
+      "verdict": "keep",
+      "deal": "£70",
+      "fit": "Exterior detail and compression. Roof lines, signage and architectural features on a school or care home you cannot get close to, plus clean background separation on client stills.",
+      "spec": "Quietly one of the sharpest cheap telephotos Canon ever made, with a stepping motor that focuses silently for video and a stabiliser that actually works at 250mm.",
+      "flop": "A plastic-barrelled consumer telephoto with no prestige, usually bought in a twin-lens kit and left in a cupboard. Resale was never a consideration for the people who own them.",
+      "catch": "Plastic mount on some versions and no weather sealing. The older non-STM EF-S 55-250mm IS and IS II go for around £100 at MPB but focus noisily and are worse for video. Make sure the listing says STM.",
+      "why": "The cheapest real reach you can buy. MPB wants over £230; a private sale at £70 is where it becomes worth owning.",
+      "fitkey": [
+        "video",
+        "walkthroughs"
+      ]
+    },
+    {
+      "id": "canon-ef-70-200-f4l",
+      "name": "Canon EF 70-200mm f/4L USM",
+      "q": "Canon EF 70-200mm f4L",
+      "cat": "Cameras",
+      "year": "1999",
+      "was": "£700",
+      "now": "£170 – £280",
+      "drop": "−76%",
+      "verdict": "keep",
+      "deal": "£140",
+      "fit": "Client video and portraits, and the only lens here that survives a body change. Full-frame EF, so it adapts to any Canon mirrorless and holds value in a way EF-S glass does not.",
+      "spec": "A genuine L: weather-resistant barrel, metal mount and optics that still hold up against anything modern. Light enough at 705g to hand-hold all day, which the f/2.8 version is not.",
+      "flop": "The non-IS version got left behind when Canon added stabilisation, and the whole EF line is being dumped as photographers move to RF. A real L lens for the price of a kit zoom.",
+      "catch": "No stabiliser on this version, so you need shutter speed or a tripod. The IS version is far better but runs £400 and up. On a 200D it is a 112-320mm equivalent, which is long for interiors.",
+      "why": "Buy this one over the EF-S lenses if you think you will ever change body. It is the only lens on this list that moves with you.",
+      "fitkey": [
+        "video",
+        "walkthroughs"
+      ]
+    },
+    {
       "id": "wacom-intuos-pro-m",
       "name": "Wacom Intuos Pro Medium (PTH-660)",
       "q": "Wacom Intuos Pro Medium",
@@ -2105,6 +2188,90 @@
       "fitkey": [
         "resale"
       ]
+    },
+    {
+      "id": "sonos-play-1",
+      "name": "Sonos Play:1",
+      "q": "Sonos Play 1",
+      "cat": "Speakers",
+      "year": "2013",
+      "was": "£169",
+      "now": "£45 – £75",
+      "drop": "−73%",
+      "verdict": "flip",
+      "deal": "£30",
+      "fit": "No business case. Sonos consumer terms do not cover commercial premises and a pub needs a licensed music supply anyway, so this is a home speaker or Vinted stock, nothing more.",
+      "fitkey": [
+        "personal",
+        "resale"
+      ],
+      "spec": "A genuinely good little speaker that still fills a kitchen, and two of them paired in stereo beat a single larger Sonos. Tiny, heavy for its size, and built to a standard the price no longer reflects.",
+      "flop": "Thirteen years old, superseded twice, and the whole smart speaker market moved to voice assistants it never had. Owners upgrading to newer Sonos dump the old ones in pairs.",
+      "catch": "Sonos moved the Play:1 onto its legacy list, alongside the Boost, Connect and Play:3, meaning stability updates only and no new features. That is the same list Sonos cut adrift once before. There is no Bluetooth and no input socket, so if support ever ends it is a brick rather than a dumb speaker. Make the seller factory reset it and confirm it is live in the app first.",
+      "why": "CeX want £55 for a battered one and £70 for a clean one, so anything near £30 is worth taking even just to move on. Buy the pair, sell the spare."
+    },
+    {
+      "id": "sonos-one-gen2",
+      "name": "Sonos One (Gen 2)",
+      "q": "Sonos One Gen 2",
+      "cat": "Speakers",
+      "year": "2019",
+      "was": "£199",
+      "now": "£100 – £140",
+      "drop": "−50%",
+      "verdict": "keep",
+      "deal": "£70",
+      "fit": "No business case either, but it is the one to buy if a Sonos is going in the house and you want it still working in five years.",
+      "fitkey": [
+        "personal",
+        "resale"
+      ],
+      "spec": "The Play:1's replacement and the same size, but with more memory, a microphone for voice and the hardware Sonos still counts as modern. Sounds marginally better and pairs with a Play:1 only as a separate room, not in stereo.",
+      "flop": "Overshadowed by the Era 100 that replaced it, and the 2024 Sonos app disaster soured the whole brand, which pushed used prices down across the range.",
+      "catch": "Gen 1 and Gen 2 look identical and the Gen 1 sells for less; check the model before paying Gen 2 money. Still needs a Sonos account and Wi-Fi, so the lock-in is the same, the clock is just further from midnight.",
+      "why": "Twice the price of a Play:1 for the version that is not on the legacy list. If the speaker is going to live in your house rather than on Vinted, pay the difference."
+    },
+    {
+      "id": "studio-monitors",
+      "name": "Yamaha HS5 / KRK Rokit 5 (pair)",
+      "q": "Yamaha HS5 pair",
+      "cat": "Speakers",
+      "year": "2013–",
+      "was": "£420",
+      "now": "£180 – £250",
+      "drop": "−57%",
+      "verdict": "biz",
+      "deal": "£140",
+      "fit": "Client video edits, directly. Flat, honest speakers are how you catch the hum, the clipped dialogue and the music that is too loud before the client does, and they pair with the audio interface already on this list.",
+      "fitkey": [
+        "studio",
+        "video"
+      ],
+      "spec": "Active nearfield monitors with the amplifier built in, so they plug straight into an interface with no separate amp. Deliberately uncoloured, which makes them unflattering to listen to and exactly right for checking work.",
+      "flop": "Bedroom producers buy them, outgrow them or give up, and a pair lands on Vinted every week. Nobody shopping for speakers to enjoy music wants something designed not to flatter.",
+      "catch": "Sold singly as often as in pairs, so read the listing carefully. They need balanced cables and an interface, not a headphone socket. Rear-ported, so they want a few inches off the wall or the bass goes boomy. KRK Rokits look better and measure worse.",
+      "why": "Business kit. A pair under £140 is the cheapest way to stop guessing at audio, and audio is what clients actually notice when it is wrong."
+    },
+    {
+      "id": "hk-soundsticks-iii",
+      "name": "Harman Kardon SoundSticks II / III",
+      "q": "Harman Kardon SoundSticks",
+      "cat": "Speakers",
+      "year": "2004–12",
+      "was": "£290",
+      "now": "£85 – £150",
+      "drop": "−71%",
+      "verdict": "keep",
+      "deal": "£60",
+      "fit": "Desk audio for the studio, and a conversation piece on a video call. The earlier SoundSticks sit in MoMA's permanent collection, which is not nothing when a client is looking over your shoulder.",
+      "fitkey": [
+        "studio",
+        "personal"
+      ],
+      "spec": "Clear acrylic 2.1 set with eight small drivers across two satellites and a downward-firing subwoofer. The II and III take a plain 3.5mm cable, so no app, no account and nothing to go obsolete.",
+      "flop": "A wired desktop speaker set in an era that went Bluetooth and then went smart. Still £290 new, which almost nobody pays, so the used ones go cheap to people who just want the look.",
+      "catch": "Three generations look near enough identical and the connection is what changes. The original from 2000 is USB only, with its own sound card inside, and was built for Apple machines; the II from 2004 moved to a 3.5mm jack. Read the listing before you buy. The acrylic also scratches and yellows with age and sunlight, so check the photos. No Bluetooth on the III, which is the point rather than a flaw.",
+      "why": "The opposite of the Sonos problem. Nothing to brick, nothing to update, no account. Plug in a cable and it works, and it will still work in twenty years. The 2000 original is the collectible one, Apple-designed and USB, but only worth it if you want it for a vintage Mac."
     }
   ]
 }
