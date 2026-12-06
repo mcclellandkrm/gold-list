@@ -431,7 +431,8 @@
         "studio",
         "video"
       ],
-      "kind": "Headphones"
+      "kind": "Headphones",
+      "current": true
     },
     {
       "id": "reolink-poe",
@@ -496,7 +497,8 @@
       "fitkey": [
         "studio"
       ],
-      "kind": "Laser printer"
+      "kind": "Laser printer",
+      "current": true
     },
     {
       "id": "field-recorder",
@@ -517,7 +519,8 @@
       "fitkey": [
         "video"
       ],
-      "kind": "Audio recorder"
+      "kind": "Audio recorder",
+      "current": true
     },
     {
       "id": "mft-bodies",
@@ -622,7 +625,8 @@
       "fitkey": [
         "studio"
       ],
-      "kind": "Pen display"
+      "kind": "Pen display",
+      "current": true
     },
     {
       "id": "entry-3d-printers",
@@ -706,7 +710,8 @@
       "fitkey": [
         "studio"
       ],
-      "kind": "Monitor"
+      "kind": "Monitor",
+      "current": true
     },
     {
       "id": "business-laptops-midrange",
@@ -749,7 +754,8 @@
       "fitkey": [
         "studio"
       ],
-      "kind": "Document scanner"
+      "kind": "Document scanner",
+      "current": true
     },
     {
       "id": "audio-interface",
@@ -771,7 +777,8 @@
         "video",
         "studio"
       ],
-      "kind": "Audio interface"
+      "kind": "Audio interface",
+      "current": true
     },
     {
       "id": "osmo-pocket",
@@ -834,7 +841,8 @@
       "fitkey": [
         "walkthroughs"
       ],
-      "kind": "Tripod"
+      "kind": "Tripod",
+      "current": true
     },
     {
       "id": "pano-heads",
@@ -855,7 +863,8 @@
       "fitkey": [
         "walkthroughs"
       ],
-      "kind": "Panoramic head"
+      "kind": "Panoramic head",
+      "current": true
     },
     {
       "id": "quest-2",
@@ -897,7 +906,8 @@
       "fitkey": [
         "studio"
       ],
-      "kind": "Label printer"
+      "kind": "Label printer",
+      "current": true
     },
     {
       "id": "ups-units",
@@ -919,7 +929,8 @@
         "studio",
         "screens"
       ],
-      "kind": "Battery backup"
+      "kind": "Battery backup",
+      "current": true
     },
     {
       "id": "poe-switches",
@@ -941,7 +952,8 @@
         "screens",
         "studio"
       ],
-      "kind": "Network switch"
+      "kind": "Network switch",
+      "current": true
     },
     {
       "id": "synology-ds220-plus",
@@ -1535,7 +1547,8 @@
         "video",
         "studio"
       ],
-      "kind": "Microphone"
+      "kind": "Microphone",
+      "current": true
     },
     {
       "id": "elgato-wave3",
@@ -1561,7 +1574,8 @@
         "video",
         "studio"
       ],
-      "kind": "Microphone"
+      "kind": "Microphone",
+      "current": true
     },
     {
       "id": "rode-nt-usb-mini",
@@ -1587,7 +1601,8 @@
         "video",
         "studio"
       ],
-      "kind": "Microphone"
+      "kind": "Microphone",
+      "current": true
     },
     {
       "id": "hyperx-quadcast-s",
@@ -1612,7 +1627,8 @@
       "fitkey": [
         "resale"
       ],
-      "kind": "Microphone"
+      "kind": "Microphone",
+      "current": true
     },
     {
       "id": "at2020usb-plus",
@@ -1638,7 +1654,8 @@
         "video",
         "studio"
       ],
-      "kind": "Microphone"
+      "kind": "Microphone",
+      "current": true
     },
     {
       "id": "rode-podmic",
@@ -1664,7 +1681,8 @@
         "video",
         "studio"
       ],
-      "kind": "Microphone"
+      "kind": "Microphone",
+      "current": true
     },
     {
       "id": "logitech-brio",
@@ -1816,7 +1834,8 @@
       "fitkey": [
         "walkthroughs"
       ],
-      "kind": "Lens"
+      "kind": "Lens",
+      "current": true
     },
     {
       "id": "canon-efs-17-55-28",
@@ -1838,7 +1857,8 @@
       "flop": "It is an EF-S lens, so it only ever fitted crop DSLRs, and the entire market walked to mirrorless. Canon never gave it a red ring or weather sealing, so it reads as a consumer lens at a professional price and nobody wants it now.",
       "catch": "The barrel extends and pumps dust into the front group. Almost every used copy has some; it rarely shows in the image, but check the listing photos against a bright background. No weather sealing. Sigma 17-50mm f/2.8 OS and Tamron 17-50mm f/2.8 are the cheaper alternatives at around half the price and most of the quality.",
       "why": "The best lens you can put on a 200D, and the one worth stretching for. At £100 it costs less than the kit zoom did new.",
-      "kind": "Lens"
+      "kind": "Lens",
+      "current": true
     },
     {
       "id": "canon-efs-15-85",
@@ -1859,7 +1879,8 @@
       "fitkey": [
         "walkthroughs"
       ],
-      "kind": "Lens"
+      "kind": "Lens",
+      "current": true
     },
     {
       "id": "canon-efs-55-250-stm",
@@ -1881,7 +1902,8 @@
         "video",
         "walkthroughs"
       ],
-      "kind": "Lens"
+      "kind": "Lens",
+      "current": true
     },
     {
       "id": "canon-ef-70-200-f4l",
@@ -1903,7 +1925,8 @@
         "video",
         "walkthroughs"
       ],
-      "kind": "Lens"
+      "kind": "Lens",
+      "current": true
     },
     {
       "id": "wacom-intuos-pro-m",
@@ -1928,7 +1951,8 @@
       "fitkey": [
         "studio"
       ],
-      "kind": "Graphics tablet"
+      "kind": "Graphics tablet",
+      "current": true
     },
     {
       "id": "mx-master-3",
@@ -1953,7 +1977,8 @@
       "fitkey": [
         "studio"
       ],
-      "kind": "Mouse"
+      "kind": "Mouse",
+      "current": true
     },
     {
       "id": "fix-venu-2",
@@ -2349,7 +2374,8 @@
       "flop": "Bedroom producers buy them, outgrow them or give up, and a pair lands on Vinted every week. Nobody shopping for speakers to enjoy music wants something designed not to flatter.",
       "catch": "Sold singly as often as in pairs, so read the listing carefully. They need balanced cables and an interface, not a headphone socket. Rear-ported, so they want a few inches off the wall or the bass goes boomy. KRK Rokits look better and measure worse.",
       "why": "Business kit. A pair under £140 is the cheapest way to stop guessing at audio, and audio is what clients actually notice when it is wrong.",
-      "kind": "Studio speakers"
+      "kind": "Studio speakers",
+      "current": true
     },
     {
       "id": "hk-soundsticks-iii",
@@ -2371,7 +2397,8 @@
       "flop": "A wired desktop speaker set in an era that went Bluetooth and then went smart. Still £290 new, which almost nobody pays, so the used ones go cheap to people who just want the look.",
       "catch": "Three generations look near enough identical and the connection is what changes. The original from 2000 is USB only, with its own sound card inside, and was built for Apple machines; the II from 2004 moved to a 3.5mm jack. Read the listing before you buy. The acrylic also scratches and yellows with age and sunlight, so check the photos. No Bluetooth on the III, which is the point rather than a flaw.",
       "why": "The opposite of the Sonos problem. Nothing to brick, nothing to update, no account. Plug in a cable and it works, and it will still work in twenty years. The 2000 original is the collectible one, Apple-designed and USB, but only worth it if you want it for a vintage Mac.",
-      "kind": "Desktop speakers"
+      "kind": "Desktop speakers",
+      "current": true
     }
   ]
 }

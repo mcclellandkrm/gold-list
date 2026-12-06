@@ -349,6 +349,16 @@
     border-radius: 2px;
     align-self: flex-start;
   }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .v-current {
+    color: var(--muted);
+    border-style: dashed;
+  }
   .v-keep { color: var(--accent); }
   .v-flip { color: var(--ink); }
   .v-biz { color: var(--caution); }
@@ -464,6 +474,8 @@
     <p><strong>Where it fits.</strong> Every entry says which part of the business it serves: walkthrough production, pub screens, client video, studio and admin, or resale. Where there is no business case it says so rather than inventing one. That line is the difference between a shopping list and a procurement list, and it is the thing to read before the price.</p>
 
     <p><strong>On the verdicts.</strong> <em>Keep</em> means the value is in owning it and resale will be slow. <em>Flip</em> means there is enough residual demand to move it on inside a fortnight. <em>Business kit</em> means it earns rather than sits. <em>Trap</em> means the discount is real but so is the reason for it. <em>Buy to fix</em> means the value only appears after a repair.</p>
+
+    <p><strong>Successor adds nothing.</strong> A second badge on some entries, and the better kind of bargain. Most things here are cheap because they aged out. These are cheap only because a bigger number came out, while the thing itself does exactly what it always did, so there is no compromise in buying the old one. The rule of thumb: glass, metal, magnets and coils stop improving, and silicon does not. That is why it sits on lenses, tripods, microphones, speakers, printers and switches, and never on a phone, a laptop or a drone.</p>
     <p><strong>Battery Swap.</strong> A third kind of discount: good hardware written off because the battery faded. On these entries the "now" figure is a tired or dead unit, and the panel shows battery cost, fixed resale value and the margin between the two. Margin assumes your time is free and the cell is good, so buy batteries from sellers who accept returns. Any sealed device that has been opened is no longer reliably waterproof. Sell it as splash-resistant and say so in the listing.</p>
     <p><strong>Two different discounts.</strong> Most of this list is cheap because it was <em>sold badly</em>. The Drawer category is cheap for a different reason: high abandonment. Kit bought on enthusiasm for a project that never started, used twice, shelved. It comes to market boxed and barely touched, from a seller who only wants the space back. Worse odds of finding one, far better condition when you do, and the lowest-risk buy on the whole page.</p>
     <p><strong>The test that matters.</strong> A steep discount tells you nothing on its own. Ask whether the thing was <em>ignored</em> or <em>rejected</em>. Ignored means good hardware that nobody was told about, and the discount is free money. Rejected means buyers tried it and said no, and the discount is the market being right. The Galaxy S25 Edge is on this list purely to hold that line in place.</p>
@@ -651,7 +663,10 @@ ${item.fix ? `
           <p>${esc(item.catch)}</p>
         </div>
 
-        <span class="verdict ${v.cls}">${esc(v.label)}</span>
+        <div class="badges">
+          <span class="verdict ${v.cls}">${esc(v.label)}</span>
+          ${item.current ? `<span class="verdict v-current" title="A newer model exists and adds nothing you would notice">Successor adds nothing</span>` : ""}
+        </div>
 
         <div class="field">
           <p>${esc(item.why)}</p>
