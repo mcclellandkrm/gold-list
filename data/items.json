@@ -2399,6 +2399,75 @@
       "why": "The opposite of the Sonos problem. Nothing to brick, nothing to update, no account. Plug in a cable and it works, and it will still work in twenty years. The 2000 original is the collectible one, Apple-designed and USB, but only worth it if you want it for a vintage Mac.",
       "kind": "Desktop speakers",
       "current": true
+    },
+    {
+      "id": "oem-speedlights",
+      "name": "Canon 580EX II / Nikon SB-900 speedlights",
+      "q": "Canon 580EX II",
+      "cat": "Lighting",
+      "kind": "Flashgun",
+      "year": "2007–08",
+      "was": "£400",
+      "now": "£25 – £70",
+      "drop": "−88%",
+      "verdict": "biz",
+      "deal": "£15",
+      "current": true,
+      "fit": "Walkthrough interiors, directly. Four of these on stands with triggers lights a care home lounge or a pub snug for less than one modern flash, and they run on AA batteries so a venue with no free sockets is no obstacle.",
+      "fitkey": [
+        "walkthroughs",
+        "video"
+      ],
+      "spec": "The flagship pro flashgun of its day, weather-sealed, metal-footed and powerful enough to bounce off a high ceiling. A flash tube does not know what year it is, and these fire the same light they fired in 2007.",
+      "flop": "The whole market moved to Godox, which made the camera makers' own flashguns worthless overnight. Nobody wants a flash locked to one brand's system when a £60 Godox talks to everything. They turn up by the boxful from retiring wedding photographers.",
+      "catch": "Buy the ones that fire, not the ones sold for spares, and watch for a melted or discoloured flash tube. Canon's older E-TTL talks properly only to Canon bodies, so for mixed use trigger them manually with cheap radio triggers and ignore the automation. AA cells only, so budget for eneloops.",
+      "why": "Business kit, and the best value on this entire list. MPB have them from £19, and four plus triggers and stands comes to less than a single new strobe."
+    },
+    {
+      "id": "elinchrom-dlite-rx",
+      "name": "Elinchrom D-Lite RX 2 / RX 4 heads",
+      "q": "Elinchrom D-Lite RX",
+      "cat": "Lighting",
+      "kind": "Studio flash",
+      "year": "2012–",
+      "was": "£349",
+      "now": "£110 – £230",
+      "drop": "−68%",
+      "verdict": "biz",
+      "deal": "£80",
+      "current": true,
+      "fit": "Studio and product work. Lighting the crane planter, Apperleys tableware or anything you shoot on a table at home, where mains power is a given and you want the same light every time.",
+      "spec": "Proper studio monoblocs with a built-in Skyport receiver, a modelling lamp so you can see what you are doing, and the Elinchrom modifier mount. Recycle fast and hold colour across the power range.",
+      "flop": "Mains-powered studio flash fell out of fashion as everyone moved to battery strobes and then to continuous LED for video. A generation of home studios was dismantled and sold.",
+      "catch": "Mains only, so no use on a site with no power. The modelling lamps are consumable and some sellers list a head as faulty when it only needs a bulb. Elinchrom's mount is its own, so the modifiers you already own probably will not fit without an adapter.",
+      "why": "Business kit. Park Cameras still want £349 for the RX 4 head new; Wex have the same head used at £122. Nothing about the light changed in between.",
+      "fitkey": [
+        "studio",
+        "video"
+      ]
+    },
+    {
+      "id": "elinchrom-elc-pro-hd",
+      "name": "Elinchrom ELC Pro HD 500 / 1000",
+      "q": "Elinchrom ELC Pro HD",
+      "cat": "Lighting",
+      "kind": "Studio flash",
+      "year": "2014",
+      "was": "£1,030",
+      "now": "£350 – £590",
+      "drop": "−66%",
+      "verdict": "keep",
+      "deal": "£300",
+      "current": true,
+      "fit": "The step up from the D-Lite if studio work becomes a real line rather than an occasional job. Overkill for a walkthrough, right for a commercial product shoot.",
+      "spec": "Elinchrom's professional monobloc: fast recycling, tight colour consistency, proper build and a modelling lamp bright enough to light by. The kind of head that outlives several cameras.",
+      "flop": "Professional studio flash has the smallest buyer pool of anything on this list. When a studio closes the heads go at whatever they fetch, and the shift to LED means fewer people replacing them.",
+      "catch": "Heavy, mains only, and the flash tubes are a real cost if one goes. The 1000 is not twice the light of the 500, it is one stop, so do not pay twice for it. Check the tube and the modelling lamp are both intact before buying.",
+      "why": "The Flash Centre list these used at £570 to £590 against an original price of £1,030, and MPB have had the 1000 at £369. Buy once at the bottom of that and never think about studio lighting again.",
+      "fitkey": [
+        "studio",
+        "video"
+      ]
     }
   ]
 }
