@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-06",
   "note": "Prices are working estimates for the UK private-sale market, not quotes. Re-check against eBay sold listings before offering.",
   "items": [
     {
@@ -21,7 +21,8 @@
       "fitkey": [
         "walkthroughs",
         "video"
-      ]
+      ],
+      "kind": "Mirrorless camera"
     },
     {
       "id": "mavic-3-classic",
@@ -42,7 +43,8 @@
       "fitkey": [
         "walkthroughs",
         "video"
-      ]
+      ],
+      "kind": "Drone"
     },
     {
       "id": "mini-pc-ryzen",
@@ -63,7 +65,8 @@
       "fitkey": [
         "screens",
         "studio"
-      ]
+      ],
+      "kind": "Mini PC"
     },
     {
       "id": "dell-ultrasharp-ipsblack",
@@ -83,7 +86,8 @@
       "fit": "Studio grading and Pano2VR work. The contrast matters when you are judging interior shadows.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Monitor"
     },
     {
       "id": "thunderbolt-dock",
@@ -103,7 +107,8 @@
       "fit": "One per working location so the laptop is a single cable at the desk and at Carolyn's.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Docking station"
     },
     {
       "id": "fuji-xh2",
@@ -124,7 +129,8 @@
       "fitkey": [
         "walkthroughs",
         "video"
-      ]
+      ],
+      "kind": "Mirrorless camera"
     },
     {
       "id": "insta360-rs-1inch",
@@ -144,7 +150,8 @@
       "fit": "Exterior 360s to bolt onto Pano2VR walkthroughs, and the cheapest aerial 360 you can legally fly.",
       "fitkey": [
         "walkthroughs"
-      ]
+      ],
+      "kind": "360 action camera"
     },
     {
       "id": "proart-studiobook",
@@ -164,7 +171,8 @@
       "fit": "Studio workstation for Pano2VR and 3D. The colour-accurate screen earns its keep on client deliverables.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "mobile-workstation",
@@ -185,7 +193,8 @@
       "fitkey": [
         "studio",
         "walkthroughs"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "technics-a800",
@@ -205,7 +214,8 @@
       "fit": "Personal. No business case.",
       "fitkey": [
         "personal"
-      ]
+      ],
+      "kind": "Headphones"
     },
     {
       "id": "sennheiser-momentum-4",
@@ -226,7 +236,8 @@
       "fitkey": [
         "personal",
         "resale"
-      ]
+      ],
+      "kind": "Headphones"
     },
     {
       "id": "lg-gram",
@@ -246,7 +257,8 @@
       "fit": "The laptop you take to Carolyn's. Light enough to carry daily, enough machine for site work and email.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "honor-magic7-pro",
@@ -267,7 +279,8 @@
       "fitkey": [
         "video",
         "walkthroughs"
-      ]
+      ],
+      "kind": "Phone"
     },
     {
       "id": "xiaomi-15-ultra",
@@ -288,7 +301,8 @@
       "fitkey": [
         "video",
         "walkthroughs"
-      ]
+      ],
+      "kind": "Phone"
     },
     {
       "id": "vivo-oppo-flagship",
@@ -309,7 +323,8 @@
       "fitkey": [
         "video",
         "resale"
-      ]
+      ],
+      "kind": "Phone"
     },
     {
       "id": "xperia-1-vii",
@@ -329,7 +344,8 @@
       "fit": "Client video on the phone. Proper manual control and a headphone jack for monitoring.",
       "fitkey": [
         "video"
-      ]
+      ],
+      "kind": "Phone"
     },
     {
       "id": "oneplus-13",
@@ -350,7 +366,8 @@
       "fitkey": [
         "resale",
         "personal"
-      ]
+      ],
+      "kind": "Phone"
     },
     {
       "id": "s25-edge-trap",
@@ -370,7 +387,8 @@
       "fit": "Avoid. Thin at the cost of battery and heat.",
       "fitkey": [
         "avoid"
-      ]
+      ],
+      "kind": "Phone"
     },
     {
       "id": "thinkcentre-tiny",
@@ -390,7 +408,8 @@
       "fit": "Pub screens. The core signage box, one per venue, VESA-mounted behind the TV.",
       "fitkey": [
         "screens"
-      ]
+      ],
+      "kind": "Mini PC"
     },
     {
       "id": "hd560s",
@@ -411,7 +430,8 @@
       "fitkey": [
         "studio",
         "video"
-      ]
+      ],
+      "kind": "Headphones"
     },
     {
       "id": "reolink-poe",
@@ -432,7 +452,8 @@
       "fitkey": [
         "walkthroughs",
         "resale"
-      ]
+      ],
+      "kind": "Security cameras"
     },
     {
       "id": "omada-eap",
@@ -453,7 +474,8 @@
       "fitkey": [
         "screens",
         "studio"
-      ]
+      ],
+      "kind": "Wi-Fi access point"
     },
     {
       "id": "brother-mono-laser",
@@ -473,7 +495,8 @@
       "fit": "Studio. Printing site plans, shot lists and invoices without the ink racket.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Laser printer"
     },
     {
       "id": "field-recorder",
@@ -493,7 +516,8 @@
       "fit": "Client video. Clean interview audio at a venue where the room is noisy and the camera mic will not do.",
       "fitkey": [
         "video"
-      ]
+      ],
+      "kind": "Audio recorder"
     },
     {
       "id": "mft-bodies",
@@ -513,7 +537,8 @@
       "fit": "Walkthrough B-camera. Light enough to carry alongside the pano head all day.",
       "fitkey": [
         "walkthroughs"
-      ]
+      ],
+      "kind": "Mirrorless camera"
     },
     {
       "id": "dji-mic",
@@ -533,7 +558,8 @@
       "fit": "Client video, directly. Two-person interviews at a venue with no cable run.",
       "fitkey": [
         "video"
-      ]
+      ],
+      "kind": "Wireless mic"
     },
     {
       "id": "elgato-stream-kit",
@@ -553,7 +579,8 @@
       "fit": "Client social content and 360school demo videos. Lighting a small room quickly.",
       "fitkey": [
         "video"
-      ]
+      ],
+      "kind": "Streaming kit"
     },
     {
       "id": "osmo-mobile",
@@ -573,7 +600,8 @@
       "fit": "Client social. Smooth walk-throughs on the phone for Instagram.",
       "fitkey": [
         "video"
-      ]
+      ],
+      "kind": "Phone gimbal"
     },
     {
       "id": "pen-displays",
@@ -593,7 +621,8 @@
       "fit": "Retouching and Pano2VR skin work. Cheaper route to the Wacom benefit.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Pen display"
     },
     {
       "id": "entry-3d-printers",
@@ -613,7 +642,8 @@
       "fit": "The crane planter, and printing camera mounts and signage brackets you would otherwise buy badly.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "3D printer"
     },
     {
       "id": "legion-go",
@@ -633,7 +663,8 @@
       "fit": "Personal. No business case, and it will not pretend otherwise.",
       "fitkey": [
         "personal"
-      ]
+      ],
+      "kind": "Portable PC"
     },
     {
       "id": "thin-clients",
@@ -653,7 +684,8 @@
       "fit": "Pub screens at the cheapest possible cost per site. Good enough for a browser in kiosk mode.",
       "fitkey": [
         "screens"
-      ]
+      ],
+      "kind": "Mini PC"
     },
     {
       "id": "ex-corp-monitors",
@@ -673,7 +705,8 @@
       "fit": "Second and third studio screens, and a cheap screen to leave at a client site during a long install.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Monitor"
     },
     {
       "id": "business-laptops-midrange",
@@ -694,7 +727,8 @@
       "fitkey": [
         "studio",
         "resale"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "document-scanner",
@@ -714,7 +748,8 @@
       "fit": "Studio admin. Getting paper receipts and signed quotes into the file structure instead of a drawer.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Document scanner"
     },
     {
       "id": "audio-interface",
@@ -735,7 +770,8 @@
       "fitkey": [
         "video",
         "studio"
-      ]
+      ],
+      "kind": "Audio interface"
     },
     {
       "id": "osmo-pocket",
@@ -755,7 +791,8 @@
       "fit": "Client social content and walk-and-talk venue clips. Pocketable, so it actually comes with you.",
       "fitkey": [
         "video"
-      ]
+      ],
+      "kind": "Pocket gimbal camera"
     },
     {
       "id": "mft-cheap-bodies",
@@ -775,7 +812,8 @@
       "fit": "Walkthrough backup, or the camera you hand a client's staff member to grab stills while you shoot 360s.",
       "fitkey": [
         "walkthroughs"
-      ]
+      ],
+      "kind": "Mirrorless camera"
     },
     {
       "id": "manfrotto-tripods",
@@ -795,7 +833,8 @@
       "fit": "Walkthroughs, directly. You can never have too many legs when a venue shoot runs across three rooms.",
       "fitkey": [
         "walkthroughs"
-      ]
+      ],
+      "kind": "Tripod"
     },
     {
       "id": "pano-heads",
@@ -815,7 +854,8 @@
       "fit": "Core walkthrough kit. A spare head means a dropped clamp does not end the shoot.",
       "fitkey": [
         "walkthroughs"
-      ]
+      ],
+      "kind": "Panoramic head"
     },
     {
       "id": "quest-2",
@@ -835,7 +875,8 @@
       "fit": "Walkthrough demos. Handing a client a headset to stand inside their own venue closes deals.",
       "fitkey": [
         "walkthroughs"
-      ]
+      ],
+      "kind": "VR headset"
     },
     {
       "id": "label-printers",
@@ -855,7 +896,8 @@
       "fit": "Studio and site. Labelling cables, drives and signage boxes so a return visit is not detective work.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Label printer"
     },
     {
       "id": "ups-units",
@@ -876,7 +918,8 @@
       "fitkey": [
         "studio",
         "screens"
-      ]
+      ],
+      "kind": "Battery backup"
     },
     {
       "id": "poe-switches",
@@ -897,7 +940,8 @@
       "fitkey": [
         "screens",
         "studio"
-      ]
+      ],
+      "kind": "Network switch"
     },
     {
       "id": "synology-ds220-plus",
@@ -917,7 +961,8 @@
       "fit": "Studio backup for panorama sets and client masters. The thing that saves you when a drive dies mid-project.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Network storage"
     },
     {
       "id": "rode-wireless-go",
@@ -937,7 +982,8 @@
       "fit": "Client video interviews. The cheaper DJI Mic alternative.",
       "fitkey": [
         "video"
-      ]
+      ],
+      "kind": "Wireless mic"
     },
     {
       "id": "garmin-epix-gen2",
@@ -962,7 +1008,8 @@
       "fitkey": [
         "personal",
         "resale"
-      ]
+      ],
+      "kind": "Sports watch"
     },
     {
       "id": "garmin-fenix-7-pro",
@@ -988,7 +1035,8 @@
       "fitkey": [
         "personal",
         "resale"
-      ]
+      ],
+      "kind": "Sports watch"
     },
     {
       "id": "garmin-instinct-2x",
@@ -1013,7 +1061,8 @@
       "fitkey": [
         "personal",
         "resale"
-      ]
+      ],
+      "kind": "Sports watch"
     },
     {
       "id": "garmin-fr255-music",
@@ -1038,7 +1087,8 @@
       "fit": "Resale. Steady demand, quick turnaround.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Running watch"
     },
     {
       "id": "garmin-venu-2-plus",
@@ -1062,7 +1112,8 @@
       "fit": "Resale, and the battery-swap donor you know how to fix.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Smartwatch"
     },
     {
       "id": "pixel-watch-1",
@@ -1087,7 +1138,8 @@
       "fit": "Avoid. Battery and support both ran out.",
       "fitkey": [
         "avoid"
-      ]
+      ],
+      "kind": "Smartwatch"
     },
     {
       "id": "galaxy-tab-s8-ultra",
@@ -1113,7 +1165,8 @@
       "fitkey": [
         "walkthroughs",
         "studio"
-      ]
+      ],
+      "kind": "Tablet"
     },
     {
       "id": "oneplus-pad",
@@ -1138,7 +1191,8 @@
       "fitkey": [
         "walkthroughs",
         "studio"
-      ]
+      ],
+      "kind": "Tablet"
     },
     {
       "id": "ipad-air-5-m1",
@@ -1159,7 +1213,8 @@
       "fitkey": [
         "walkthroughs",
         "video"
-      ]
+      ],
+      "kind": "Tablet"
     },
     {
       "id": "surface-laptop-studio",
@@ -1182,7 +1237,8 @@
       "fit": "Client-facing sketching and markup. Nice, not necessary.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "thinkpad-t14s-gen3",
@@ -1202,7 +1258,8 @@
       "fit": "Daily driver for site visits and admin if the L14 goes.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "x1-carbon-gen10",
@@ -1222,7 +1279,8 @@
       "fit": "Client-facing laptop. The one you open in a headmaster's office.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "macbook-air-m1",
@@ -1242,7 +1300,8 @@
       "fit": "The macOS box for anything Apple-only, and testing how client sites render in Safari.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "mac-mini-m1",
@@ -1262,7 +1321,8 @@
       "fit": "Always-on Mac for Safari testing and as a quiet render node. Cheapest way to keep macOS in the studio.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Mini PC"
     },
     {
       "id": "thinkpad-l14-gen3",
@@ -1282,7 +1342,8 @@
       "fit": "You already run one. A second at the right price is a spare that keeps you working through a failure.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "elitebook-840-g8",
@@ -1302,7 +1363,8 @@
       "fit": "Site laptop, or the donor that supplies RAM and NVMe drives to the L14s.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Laptop"
     },
     {
       "id": "optiplex-elitedesk-mini",
@@ -1323,7 +1385,8 @@
       "fitkey": [
         "screens",
         "studio"
-      ]
+      ],
+      "kind": "Mini PC"
     },
     {
       "id": "zenfone-10",
@@ -1348,7 +1411,8 @@
       "fitkey": [
         "personal",
         "resale"
-      ]
+      ],
+      "kind": "Phone"
     },
     {
       "id": "xperia-1v",
@@ -1368,7 +1432,8 @@
       "fit": "Client video on the phone, cheaper than the VII.",
       "fitkey": [
         "video"
-      ]
+      ],
+      "kind": "Phone"
     },
     {
       "id": "ricoh-theta-z1",
@@ -1392,7 +1457,8 @@
       "fit": "Walkthrough scouting and quick-turn jobs. Fast single-shot 360s for pre-visits and care home part-shoots where a full Pano2VR set is overkill.",
       "fitkey": [
         "walkthroughs"
-      ]
+      ],
+      "kind": "360 camera"
     },
     {
       "id": "canon-eos-rp",
@@ -1417,7 +1483,8 @@
       "fitkey": [
         "walkthroughs",
         "video"
-      ]
+      ],
+      "kind": "Mirrorless camera"
     },
     {
       "id": "osmo-action-4",
@@ -1441,7 +1508,8 @@
       "fit": "Client social and behind-the-scenes. Useful for the Instagram shout-outs without risking the main body.",
       "fitkey": [
         "video"
-      ]
+      ],
+      "kind": "Action camera"
     },
     {
       "id": "shure-mv7",
@@ -1466,7 +1534,8 @@
       "fitkey": [
         "video",
         "studio"
-      ]
+      ],
+      "kind": "Microphone"
     },
     {
       "id": "elgato-wave3",
@@ -1491,7 +1560,8 @@
       "fitkey": [
         "video",
         "studio"
-      ]
+      ],
+      "kind": "Microphone"
     },
     {
       "id": "rode-nt-usb-mini",
@@ -1516,7 +1586,8 @@
       "fitkey": [
         "video",
         "studio"
-      ]
+      ],
+      "kind": "Microphone"
     },
     {
       "id": "hyperx-quadcast-s",
@@ -1540,7 +1611,8 @@
       "fit": "Resale mostly. Sells fast on the look rather than the sound.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Microphone"
     },
     {
       "id": "at2020usb-plus",
@@ -1565,7 +1637,8 @@
       "fitkey": [
         "video",
         "studio"
-      ]
+      ],
+      "kind": "Microphone"
     },
     {
       "id": "rode-podmic",
@@ -1590,7 +1663,8 @@
       "fitkey": [
         "video",
         "studio"
-      ]
+      ],
+      "kind": "Microphone"
     },
     {
       "id": "logitech-brio",
@@ -1615,7 +1689,8 @@
       "fitkey": [
         "studio",
         "video"
-      ]
+      ],
+      "kind": "Webcam"
     },
     {
       "id": "sony-wh1000xm4",
@@ -1639,7 +1714,8 @@
       "fitkey": [
         "personal",
         "resale"
-      ]
+      ],
+      "kind": "Headphones"
     },
     {
       "id": "sony-wf1000xm4",
@@ -1663,7 +1739,8 @@
       "fit": "Avoid. The battery fault is the whole story.",
       "fitkey": [
         "avoid"
-      ]
+      ],
+      "kind": "Earbuds"
     },
     {
       "id": "kindle-oasis-3",
@@ -1687,7 +1764,8 @@
       "fit": "Personal. No business case.",
       "fitkey": [
         "personal"
-      ]
+      ],
+      "kind": "E-reader"
     },
     {
       "id": "galaxy-watch5-pro",
@@ -1712,7 +1790,8 @@
       "fitkey": [
         "personal",
         "resale"
-      ]
+      ],
+      "kind": "Smartwatch"
     },
     {
       "id": "canon-efs-10-18",
@@ -1736,7 +1815,8 @@
       "fit": "Interior stills on a crop body. Wide enough for small rooms, which is most of what a care home needs.",
       "fitkey": [
         "walkthroughs"
-      ]
+      ],
+      "kind": "Lens"
     },
     {
       "id": "canon-efs-17-55-28",
@@ -1757,7 +1837,8 @@
       "spec": "L-grade optics without the red ring: constant f/2.8 through the range, ring USM focus and a 3-stop stabiliser. Sharp wide open, which is the whole point of owning it.",
       "flop": "It is an EF-S lens, so it only ever fitted crop DSLRs, and the entire market walked to mirrorless. Canon never gave it a red ring or weather sealing, so it reads as a consumer lens at a professional price and nobody wants it now.",
       "catch": "The barrel extends and pumps dust into the front group. Almost every used copy has some; it rarely shows in the image, but check the listing photos against a bright background. No weather sealing. Sigma 17-50mm f/2.8 OS and Tamron 17-50mm f/2.8 are the cheaper alternatives at around half the price and most of the quality.",
-      "why": "The best lens you can put on a 200D, and the one worth stretching for. At £100 it costs less than the kit zoom did new."
+      "why": "The best lens you can put on a 200D, and the one worth stretching for. At £100 it costs less than the kit zoom did new.",
+      "kind": "Lens"
     },
     {
       "id": "canon-efs-15-85",
@@ -1777,7 +1858,8 @@
       "why": "The sensible buy if the 17-55 is out of reach. Under £70 it is the cheapest way to make a 200D genuinely useful on a job.",
       "fitkey": [
         "walkthroughs"
-      ]
+      ],
+      "kind": "Lens"
     },
     {
       "id": "canon-efs-55-250-stm",
@@ -1798,7 +1880,8 @@
       "fitkey": [
         "video",
         "walkthroughs"
-      ]
+      ],
+      "kind": "Lens"
     },
     {
       "id": "canon-ef-70-200-f4l",
@@ -1819,7 +1902,8 @@
       "fitkey": [
         "video",
         "walkthroughs"
-      ]
+      ],
+      "kind": "Lens"
     },
     {
       "id": "wacom-intuos-pro-m",
@@ -1843,7 +1927,8 @@
       "fit": "Retouching interiors and masking in Pano2VR skins. Faster than a mouse for the fiddly work.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Graphics tablet"
     },
     {
       "id": "mx-master-3",
@@ -1867,7 +1952,8 @@
       "fit": "Studio comfort. No revenue case, but you are at the desk a lot.",
       "fitkey": [
         "studio"
-      ]
+      ],
+      "kind": "Mouse"
     },
     {
       "id": "fix-venu-2",
@@ -1899,7 +1985,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Smartwatch"
     },
     {
       "id": "fix-fenix-5-plus",
@@ -1931,7 +2018,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Sports watch"
     },
     {
       "id": "fix-forerunner-945",
@@ -1963,7 +2051,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Running watch"
     },
     {
       "id": "fix-vivoactive-4",
@@ -1995,7 +2084,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Smartwatch"
     },
     {
       "id": "fix-sony-xm3",
@@ -2027,7 +2117,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Headphones"
     },
     {
       "id": "fix-bose-qc35-ii",
@@ -2059,7 +2150,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Headphones"
     },
     {
       "id": "fix-dyson-v11",
@@ -2091,7 +2183,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Cordless vacuum"
     },
     {
       "id": "fix-kindle-pw4",
@@ -2123,7 +2216,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "E-reader"
     },
     {
       "id": "fix-switch-lite",
@@ -2155,7 +2249,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Handheld console"
     },
     {
       "id": "fix-roomba-980",
@@ -2187,7 +2282,8 @@
       "fit": "Resale margin. Buy tired, swap the cell, sell working — the category exists for the spread, not for keeping.",
       "fitkey": [
         "resale"
-      ]
+      ],
+      "kind": "Robot vacuum"
     },
     {
       "id": "sonos-play-1",
@@ -2208,7 +2304,8 @@
       "spec": "A genuinely good little speaker that still fills a kitchen, and two of them paired in stereo beat a single larger Sonos. Tiny, heavy for its size, and built to a standard the price no longer reflects.",
       "flop": "Thirteen years old, superseded twice, and the whole smart speaker market moved to voice assistants it never had. Owners upgrading to newer Sonos dump the old ones in pairs.",
       "catch": "Sonos moved the Play:1 onto its legacy list, alongside the Boost, Connect and Play:3, meaning stability updates only and no new features. That is the same list Sonos cut adrift once before. There is no Bluetooth and no input socket, so if support ever ends it is a brick rather than a dumb speaker. Make the seller factory reset it and confirm it is live in the app first.",
-      "why": "CeX want £55 for a battered one and £70 for a clean one, so anything near £30 is worth taking even just to move on. Buy the pair, sell the spare."
+      "why": "CeX want £55 for a battered one and £70 for a clean one, so anything near £30 is worth taking even just to move on. Buy the pair, sell the spare.",
+      "kind": "Wireless speaker"
     },
     {
       "id": "sonos-one-gen2",
@@ -2229,7 +2326,8 @@
       "spec": "The Play:1's replacement and the same size, but with more memory, a microphone for voice and the hardware Sonos still counts as modern. Sounds marginally better and pairs with a Play:1 only as a separate room, not in stereo.",
       "flop": "Overshadowed by the Era 100 that replaced it, and the 2024 Sonos app disaster soured the whole brand, which pushed used prices down across the range.",
       "catch": "Gen 1 and Gen 2 look identical and the Gen 1 sells for less; check the model before paying Gen 2 money. Still needs a Sonos account and Wi-Fi, so the lock-in is the same, the clock is just further from midnight.",
-      "why": "Twice the price of a Play:1 for the version that is not on the legacy list. If the speaker is going to live in your house rather than on Vinted, pay the difference."
+      "why": "Twice the price of a Play:1 for the version that is not on the legacy list. If the speaker is going to live in your house rather than on Vinted, pay the difference.",
+      "kind": "Wireless speaker"
     },
     {
       "id": "studio-monitors",
@@ -2250,7 +2348,8 @@
       "spec": "Active nearfield monitors with the amplifier built in, so they plug straight into an interface with no separate amp. Deliberately uncoloured, which makes them unflattering to listen to and exactly right for checking work.",
       "flop": "Bedroom producers buy them, outgrow them or give up, and a pair lands on Vinted every week. Nobody shopping for speakers to enjoy music wants something designed not to flatter.",
       "catch": "Sold singly as often as in pairs, so read the listing carefully. They need balanced cables and an interface, not a headphone socket. Rear-ported, so they want a few inches off the wall or the bass goes boomy. KRK Rokits look better and measure worse.",
-      "why": "Business kit. A pair under £140 is the cheapest way to stop guessing at audio, and audio is what clients actually notice when it is wrong."
+      "why": "Business kit. A pair under £140 is the cheapest way to stop guessing at audio, and audio is what clients actually notice when it is wrong.",
+      "kind": "Studio speakers"
     },
     {
       "id": "hk-soundsticks-iii",
@@ -2271,7 +2370,8 @@
       "spec": "Clear acrylic 2.1 set with eight small drivers across two satellites and a downward-firing subwoofer. The II and III take a plain 3.5mm cable, so no app, no account and nothing to go obsolete.",
       "flop": "A wired desktop speaker set in an era that went Bluetooth and then went smart. Still £290 new, which almost nobody pays, so the used ones go cheap to people who just want the look.",
       "catch": "Three generations look near enough identical and the connection is what changes. The original from 2000 is USB only, with its own sound card inside, and was built for Apple machines; the II from 2004 moved to a 3.5mm jack. Read the listing before you buy. The acrylic also scratches and yellows with age and sunlight, so check the photos. No Bluetooth on the III, which is the point rather than a flaw.",
-      "why": "The opposite of the Sonos problem. Nothing to brick, nothing to update, no account. Plug in a cable and it works, and it will still work in twenty years. The 2000 original is the collectible one, Apple-designed and USB, but only worth it if you want it for a vintage Mac."
+      "why": "The opposite of the Sonos problem. Nothing to brick, nothing to update, no account. Plug in a cable and it works, and it will still work in twenty years. The 2000 original is the collectible one, Apple-designed and USB, but only worth it if you want it for a vintage Mac.",
+      "kind": "Desktop speakers"
     }
   ]
 }

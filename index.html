@@ -231,6 +231,10 @@
     color: var(--faint);
     margin-bottom: 6px;
   }
+  .eyebrow .kind {
+    color: var(--muted);
+    font-weight: 600;
+  }
 
   .entry h2 {
     font-family: var(--display);
@@ -490,6 +494,14 @@ const TIERS = [
   { key: "top",  label: "£500+", test: n => n >= 500 }
 ];
 
+// Plain-word type for the card eyebrow, skipped when it just repeats the category.
+function kindLabel(item) {
+  if (!item.kind) return "";
+  const sing = s => String(s).toLowerCase().replace(/s$/, "");
+  if (sing(item.kind) === sing(item.cat)) return "";
+  return ` · <span class="kind">${esc(item.kind)}</span>`;
+}
+
 // Entry price = the deal ceiling, the number worth acting below.
 function entryPrice(item) {
   const m = String(item.deal || item.now).match(/£\s*([\d,]+)/);
@@ -587,7 +599,7 @@ function render() {
       <article class="entry${item.verdict === "trap" ? " is-trap" : ""}">
         <div class="entry-head">
           <div>
-            <div class="eyebrow">${esc(item.cat)} · ${esc(item.year)}</div>
+            <div class="eyebrow">${esc(item.cat)}${kindLabel(item)} · ${esc(item.year)}</div>
             <h2>${esc(item.name)}</h2>
           </div>
           <button class="star" type="button" data-id="${esc(item.id)}" aria-pressed="${on}"
